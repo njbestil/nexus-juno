@@ -16,3 +16,8 @@ GitHub Issues/Projects control task metadata and workflow; the application repo 
 ## Where to read next
 
 Read the application repo's `AGENTS.md`, current requirements and ADRs, and the specific Issue. Do not store a second task list here or presume a feature is ready because its tracking ID exists.
+
+## Canonical UAT suite
+
+- **Local UAT path:** `D:\Developer\nexus-juno\engineering-playbook\products\b2b-portal\uat` (inside this playbook).
+- **Live workbook:** [UAT-Test-Suite.xlsx](uat/UAT-Test-Suite.xlsx). Start with its Instructions and Progress tabs. QA maintains cases/readiness; the Project Owner supplies human results and final business acceptance. Existing Markdown UAT is retained as historical source material.

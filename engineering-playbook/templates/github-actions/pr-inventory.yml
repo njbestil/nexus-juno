@@ -1,0 +1,29 @@
+# Follow protocols/github-authentication.md before copying or enabling.
+name: Count open pull requests
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  inventory:
+    if: github.repository == 'OWNER/REPO' && github.ref == 'refs/heads/main' && github.ref_protected
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Request repository read access
+        id: app
+        uses: actions/create-github-app-token@REPLACE_WITH_REVIEWED_FULL_SHA
+        with:
+          client-id: ${{ vars.APP_CLIENT_ID }}
+          permission-pull-requests: read
+      - name: Count open records
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          set -euo pipefail
+          test -n "$GH_TOKEN"
+          count=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+            --jq '.[].id' 2>/dev/null | wc -l)
+          printf 'Open pull requests: %s\n' "$count"

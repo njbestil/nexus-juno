@@ -1,5 +1,13 @@
 # Protocol — Engineering Workflow
 
+The UAT deliverable is **UAT-Test-Suite.xlsx** under products/<project>/uat/ relative to the Engineering Playbook. Follow [the workbook specification](../templates/uat/workbook-spec.md) for the seven tabs, editable human results and progress formulas. Shared instructions remain Markdown; generated live UAT is Excel.
+
+## UAT throughout the lifecycle
+
+Apply [UAT workflow](uat-workflow.md) and [standards](../standards/uat-standards.md). PM plans UAT; QA prepares business cases before/alongside features. QA assesses each issue and follows [batch synchronization](uat-workflow.md#workbook-synchronization) for affected records in `products/<project>/uat/` relative to the Engineering Playbook directory.
+
+Review handoffs include affected IDs, implementation/QA evidence, verified environment/data readiness and required retests. Release ready subsets for incremental human testing. UAT Development Status, UAT Readiness Status and UAT Result are separate from GitHub Project Status. Completed engineering does not imply Ready for UAT or final business acceptance. Where the definition of done requires human UAT, keep that gate open until explicit human evidence/approval exists.
+
 ## Project states
 
 The expected GitHub Project Status workflow is:

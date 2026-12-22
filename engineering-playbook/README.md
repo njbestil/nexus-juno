@@ -1,5 +1,15 @@
 # AI Workforce — Codex Engineering Department
 
+The UAT deliverable is **UAT-Test-Suite.xlsx** under products/<project>/uat/ relative to the Engineering Playbook. Follow [the workbook specification](templates/uat/workbook-spec.md) for the seven tabs, editable human results and progress formulas. Shared instructions remain Markdown; generated live UAT is Excel.
+
+## Continuous User Acceptance Testing
+
+Every current and future product has a mandatory UAT Test Suite maintained before/alongside development and throughout QA and later changes. Follow [UAT standards](standards/uat-standards.md), [workflow and responsibilities](protocols/uat-workflow.md) and [templates](templates/uat/README.md).
+
+Canonical project artifacts live at `engineering-playbook/products/<project>/uat/`, alongside the product's profile and meeting minutes; shared templates live in `templates/uat/`. All relative UAT paths resolve against the Engineering Playbook directory. UAT records support verification; GitHub Issues/Projects retain planning authority. Manual UAT and final business approval belong to the Project Owner.
+
+Use **`Prepare UAT for <project>`** to initialize or refresh one product's suite, for example `Prepare UAT for b2b-portal`. Use **`Prepare UAT for all registered products`** only when a registry-wide initialization/refresh is wanted. These are natural-language triggers, not registered slash commands. See [the workflow](protocols/uat-workflow.md). Editing this instruction does not itself execute either trigger.
+
 This repository defines **reusable engineering behavior**, not an application. Codex executes work; GitHub Issues are work units; GitHub Projects is the planning/status system; each product repository owns its source code and durable technical decisions.
 
 ## Roles
@@ -15,7 +25,7 @@ This repository defines **reusable engineering behavior**, not an application. C
 ## Directory layout
 
 ```text
-ai-workforce/
+engineering-playbook/
 ├── AGENTS.md                 # Entry-point rules
 ├── agents/                   # Who does the work
 ├── protocols/                # Routing, execution, handoffs, Git, review, release
@@ -30,14 +40,14 @@ Share the same versioned instructions in every application repo using a Git subm
 
 ```bash
 # Run from an application repository root; replace <owner>.
-git submodule add https://github.com/<owner>/ai-workforce.git .ai-workforce
+git submodule add https://github.com/<owner>/engineering-playbook.git engineering-playbook
 git submodule update --init --recursive
-cp .ai-workforce/templates/product-AGENTS.md AGENTS.md
+cp engineering-playbook/templates/product-AGENTS.md AGENTS.md
 ```
 
 Edit the copied `AGENTS.md` to set the application **repository**, **GitHub Project**, local test commands, and architecture paths. Commit the project-level `AGENTS.md` and pinned submodule revision. This makes the shared instructions available in local and CI/Codex checkouts **when the submodule is initialized**.
 
-> Codex automatically discovers applicable `AGENTS.md` files, but does **not** automatically execute the roles described in arbitrary Markdown files. The application-level `AGENTS.md` must instruct Codex to read `.ai-workforce/AGENTS.md` and the relevant role/protocol files. A submodule alone is insufficient.
+> Codex automatically discovers applicable `AGENTS.md` files, but does **not** automatically execute the roles described in arbitrary Markdown files. The application-level `AGENTS.md` must instruct Codex to read `engineering-playbook/AGENTS.md` and the relevant role/protocol files. A submodule alone is insufficient.
 
 ## Prompt examples
 

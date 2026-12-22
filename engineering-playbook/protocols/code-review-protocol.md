@@ -1,5 +1,11 @@
 # Protocol — Code Review
 
+## UAT review gate
+
+For behavior-affecting work, check the [UAT workflow](uat-workflow.md): scenarios/cases match approved criteria and implementation; positive/negative/edge/end-to-end coverage is traceable; current setup/data/provider limits are clear; affected records are current or listed for [batch synchronization](uat-workflow.md#workbook-synchronization) within the permitted window; existing human runs survive changes and required retests are recorded.
+
+Ready for UAT needs complete implementation, passed internal QA for the intended revision, current documentation and available data/environment. Missing evidence prevents readiness, regardless of Issue status. Separate internal QA from human validation and leave final business approval to the Project Owner.
+
 ## Scope
 
 Review the exact Issue, linked PR, changed files, affected contracts, tests and nearby regression paths. Do not assume a passing build proves acceptance criteria.

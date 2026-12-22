@@ -1,0 +1,33 @@
+{
+  "case_ids": 90,
+  "scenarios": 20,
+  "requirements": 106,
+  "checkpoints_preserved": 368,
+  "tables": 20,
+  "panes": {
+    "Test Cases": {
+      "xSplit": "2",
+      "ySplit": "5",
+      "topLeftCell": "C6",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "Scenarios": {
+      "xSplit": "2",
+      "ySplit": "5",
+      "topLeftCell": "C6",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    },
+    "Execution History": {
+      "xSplit": "2",
+      "ySplit": "5",
+      "topLeftCell": "C6",
+      "activePane": "bottomRight",
+      "state": "frozen"
+    }
+  },
+  "formula_errors": 0,
+  "human_runs": 0,
+  "result": "passed"
+}

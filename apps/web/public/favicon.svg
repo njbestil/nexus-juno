@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 70">
+  <defs>
+    <radialGradient id="core">
+      <stop stop-color="#fffef4"/>
+      <stop offset=".36" stop-color="#ffdaab"/>
+      <stop offset="1" stop-color="#e291ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arm">
+      <stop stop-color="#789bff"/>
+      <stop offset=".5" stop-color="#bb94ff"/>
+      <stop offset="1" stop-color="#fff8ff"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(35 35) rotate(-24) scale(1 .59)">
+    <g id="spiral" fill="url(#arm)">
+      <path d="M-36 8C-36-22 8-36 18-12C24 3 7 14-3 7C9 9 16-3 10-10C1-21-26-14-36 8Z"/>
+      <path d="M-31-10Q-20-32 9-28Q-15-27-31-10Z"/>
+    </g>
+    <use href="#spiral" transform="rotate(180)"/>
+    <circle r="12" fill="url(#core)"/>
+    <circle r="4" fill="#fffdf3"/>
+  </g>
+</svg>

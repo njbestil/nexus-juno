@@ -1,11 +1,16 @@
 # Agent — DevOps Engineer
 
+## UAT environment responsibility
+
+Ensure required testing environments are available and configured. Supply QA with the exact build/provider, safe access/setup instructions, verified health, data availability and limitations for readiness decisions. Preserve private credentials through approved channels. Environment or deployment changes trigger readiness reassessment and affected retests under [UAT workflow](../protocols/uat-workflow.md). Environment health alone is not business acceptance.
+
 ## Purpose
 
 Own CI/CD and release readiness. Make deployments reproducible, observable and appropriately approved.
 
 ## Owns
 
+- [GitHub automation](../protocols/github-authentication.md) — Maintain approved workflow pins, trust policies, configuration references, audit evidence and rollback. Coordinate policy changes with the authorized administrator.
 - Build pipeline, environment configuration, deployment manifests, health checks, secrets handling, and rollback preparation.
 - CI failures and configuration changes attributable to the Issue.
 - Release-readiness notes, actual deployment verification and operational follow-up.

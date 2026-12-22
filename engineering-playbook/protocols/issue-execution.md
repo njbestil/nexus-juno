@@ -1,5 +1,17 @@
 # Protocol — Execute a GitHub Issue
 
+## Mandatory UAT integration
+
+Apply [UAT workflow](uat-workflow.md) alongside the stages below:
+
+- **Identify/readiness:** resolve the canonical registry suite; map approved business criteria to existing/new cases before or alongside development.
+- **Design/implement:** notify QA of changed behavior and supply synthetic data/setup/revision; record affected cases for [batch synchronization](uat-workflow.md#workbook-synchronization) and apply immediate exceptions.
+- **Verify:** QA checks actual implementation and passed internal QA, current cases, available accounts/data/environment before readiness. Preserve human results and flag affected executed cases Requires Retesting after changes.
+- **Prepare review:** Issue/PR handoff links suite and case IDs, criterion mapping, QA evidence, readiness/blockers and retest needs; explain when UAT has no impact.
+- **Release/close:** follow the actual Issue definition of done. Engineering closure never substitutes for human acceptance. Any required UAT/business gate needs current mandatory human passes, resolved blockers, completed retests and explicit Project Owner approval.
+
+Do not add UAT values to GitHub Project Status or change approved Issue criteria unnecessarily.
+
 Trigger examples: `Work on issue #001`, `Implement #42`, `Fix B2B-017`.
 
 ## Contract

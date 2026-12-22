@@ -1,5 +1,9 @@
 # Standard — Testing and Evidence
 
+## Mandatory manual business UAT
+
+Maintain the [UAT Test Suite](uat-standards.md) before/alongside development and follow [batch synchronization](../protocols/uat-workflow.md#workbook-synchronization) after assessing each issue. Automated tests and internal browser QA are distinct from human UAT. Preserve traceable scenarios, cases, data, human history and current progress at `products/<project>/uat/` relative to the Engineering Playbook directory; apply [the workflow](../protocols/uat-workflow.md) and its readiness/acceptance gates. Never count AI-run checks as human Passed results.
+
 ## Test layers
 
 - **Unit:** logic, invariants, edge cases and error handling.

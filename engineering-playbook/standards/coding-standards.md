@@ -13,4 +13,6 @@ These are language-agnostic defaults; product-specific conventions and linters d
 9. **Maintenance:** remove debugging leftovers, dead code and outdated comments. Update nearby docs only when behavior materially changes.
 10. **Verification:** run the product's applicable formatter/linter/typechecker/build/test commands. Record what passed, failed, and was not run.
 
-Do not impose a specific language, framework, formatter or folder layout on a product that has already made those decisions.
+For frontend work, also follow [`frontend-standards.md`](frontend-standards.md): feature/component ownership, Tailwind styling reuse, and conditional classes with `clsx`.
+
+Do not impose a specific language, framework, formatter or folder layout on a product that has already made those decisions. Apply shared frontend preferences through an agreed proposal when existing product decisions differ.

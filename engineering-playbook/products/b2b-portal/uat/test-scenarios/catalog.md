@@ -1,0 +1,13 @@
+# B2B-SCENARIO-CATALOG — Account catalogue and commercial facts
+
+- **Approved requirements / acceptance criteria:** [#44](https://github.com/njbestil/b2b-portal/issues/44), [#46](https://github.com/njbestil/b2b-portal/issues/46), [#47](https://github.com/njbestil/b2b-portal/issues/47), [#48](https://github.com/njbestil/b2b-portal/issues/48), [#49](https://github.com/njbestil/b2b-portal/issues/49), [#50](https://github.com/njbestil/b2b-portal/issues/50), [#144](https://github.com/njbestil/b2b-portal/issues/144); exact bullets and technical coverage obligations in [requirements coverage](../requirements-coverage.md).
+- **User roles and business goal:** Customer Admin + User in two companies; Customer User. Validate account catalogue and commercial facts using real supported operations.
+- **Preconditions, provider and environment boundaries:** JSON + PostgreSQL. Actual build, accounts and environment must be verified; no shared/production fixture. SQL submission and supported JSON behavior are distinct.
+- **Positive path:** Tenant eligibility and account prices; follow its canonical persisted results through supported navigation.
+- **Negative / edge paths:** Combined filters and paging; Empty results, literal search and unavailable data; Exact MOQ, UOM and missing pack information; No ordering or stock reservation from browsing.
+- **End-to-end dependencies:** authenticated current role/company/assignment where required; selected store and HTTP Mock source as documented; preserved order/audit/invoice/notification correlations. Cross-feature journeys are in [E2E](e2e.md).
+- **Test data:** [D-CATALOG](../test-data.md).
+- **Runbooks:** [catalog-sync.md](https://github.com/njbestil/b2b-portal/blob/55b57bfb7d25fc5189734240c360db9d68f2bd1d/docs/catalog-sync.md), [customer-catalog-api.md](https://github.com/njbestil/b2b-portal/blob/55b57bfb7d25fc5189734240c360db9d68f2bd1d/docs/customer-catalog-api.md), [mock-erp-catalog.md](https://github.com/njbestil/b2b-portal/blob/55b57bfb7d25fc5189734240c360db9d68f2bd1d/docs/mock-erp-catalog.md)
+- **Cases:** [B2B-UAT-CATALOG-001](../test-cases/b2b-uat-catalog-001.md), [B2B-UAT-CATALOG-002](../test-cases/b2b-uat-catalog-002.md), [B2B-UAT-CATALOG-003](../test-cases/b2b-uat-catalog-003.md), [B2B-UAT-CATALOG-004](../test-cases/b2b-uat-catalog-004.md), [B2B-UAT-CATALOG-005](../test-cases/b2b-uat-catalog-005.md).
+- **Coverage gaps / evidence:** all cases remain Blocked until exact-build QA, fixtures/accounts and environment are verified. Provider technical guarantees require the linked internal tests; manual happy paths do not prove concurrency/recovery/security comprehensively.
+- **Last updated:** 2026-11-30; revision 1.

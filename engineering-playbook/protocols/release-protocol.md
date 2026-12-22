@@ -1,5 +1,9 @@
 # Protocol — Release and Deployment
 
+## UAT and business acceptance gate
+
+Include the canonical suite, exact release build/provider/environment, current progress and required owner approval in preflight. For final business acceptance, verify all mandatory cases have current human passes, blocking defects are resolved and required retesting is complete, with explicit Project Owner approval. AI QA, a closed Issue or 100% execution cannot grant this approval. Reassess cases after release/configuration changes under [UAT workflow](uat-workflow.md). UAT approval does not itself authorize a production deployment.
+
 ## Release preparation
 
 DevOps reads product-specific runbooks, the exact Issues/PRs, environment constraints, branch protections, migrations, CI results and required approvals.

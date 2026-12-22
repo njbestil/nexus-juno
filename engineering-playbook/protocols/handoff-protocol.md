@@ -1,5 +1,9 @@
 # Protocol — Role Handoffs
 
+## UAT handoff evidence
+
+Add the canonical `engineering-playbook/products/<project>/uat/` (relative to the Nexus Juno workspace root) path (or verified published link), affected scenario/case IDs, approved criterion references, implementation revision, internal QA results, environment/data evidence, readiness/blockers and retest scope to relevant Issue/PR handoffs. Explain no-impact decisions. Link human runs without replacing them or claiming AI validation as human acceptance. UAT is a mandatory verification artifact; GitHub remains the task tracker. Follow [UAT workflow](uat-workflow.md).
+
 ## Goal
 
 Enable the next role (or later Codex session) to continue work **without relying on transient chat history**. Keep the GitHub Issue, PR and repository as the durable records.
@@ -26,7 +30,7 @@ Use an Issue comment for scope/coordination decisions and a PR description/revie
 - **PR:** implementation summary, tests/CI, screenshots when relevant, QA findings and resolution.
 - **Product repo:** durable ADR, architecture, code, tests, runbooks.
 - **GitHub Project:** status and configured planning metadata.
-- **`ai-workforce`:** role/protocol/standard definitions only; never copy every Issue into Markdown here.
+- **`engineering-playbook`:** shared role/protocol/standard definitions, product profiles, and historical minutes under `products/<project>/meeting-minutes/`; never copy every Issue into Markdown here.
 
 ## Rules
 
@@ -35,3 +39,4 @@ Use an Issue comment for scope/coordination decisions and a PR description/revie
 3. Do not post secrets, private user data, credentials or sensitive payloads into comments.
 4. Do not flood the Issue with repetitive status comments; update only at meaningful transitions.
 5. If GitHub cannot be accessed, give a copyable local handoff and explicitly say it was **not posted**.
+6. When a product meeting is active, supply your detailed work, artifacts, decisions, checks and results, blockers, and continuation instructions to the PM for consolidation into the single meeting file under [`meeting-minutes.md`](meeting-minutes.md). Do not create separate agent logs. This supplements required Issue/PR handoffs and does not authorize messaging other chats.
